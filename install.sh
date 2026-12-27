@@ -73,7 +73,7 @@ cleanup() { rm -rf "$TEMP_DIR"; }
 trap cleanup EXIT
 
 # --- Constants ---
-REPO="yannmasoch/nautilus-my-computer"
+REPO="sudonuker/nautilus-my-computer"
 EXT_DIR="$HOME/.local/share/nautilus-python/extensions"
 EXT_FILE="nautilus-my-computer.py"
 PKG_DIR="nautilus_my_computer"
