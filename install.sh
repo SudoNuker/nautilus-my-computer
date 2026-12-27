@@ -4,7 +4,7 @@
 # Wrap everything in main() so a truncated curl | sh never executes a half-downloaded script.
 #
 # Latest release:
-#   curl -fsSL https://raw.githubusercontent.com/yannmasoch/nautilus-my-computer/main/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/sudonuker/nautilus-my-computer/main/install.sh | sh
 #
 # Specific version:
 #   curl -fsSL https://.../install.sh | sh -s -- --version=v0.1.1
@@ -77,7 +77,7 @@ REPO="sudonuker/nautilus-my-computer"
 EXT_DIR="$HOME/.local/share/nautilus-python/extensions"
 EXT_FILE="nautilus-my-computer.py"
 PKG_DIR="nautilus_my_computer"
-SCHEMA_ID="io.github.yannmasoch.nautilus-my-computer"
+SCHEMA_ID="io.github.sudonuker.nautilus-my-computer"
 SCHEMA_FILE="$SCHEMA_ID.gschema.xml"
 USER_SCHEMA_DIR="$HOME/.local/share/glib-2.0/schemas"
 GETTEXT_DOMAIN="${EXT_FILE%.py}"
